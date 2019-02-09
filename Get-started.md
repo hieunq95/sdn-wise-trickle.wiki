@@ -8,11 +8,13 @@
 Update the mspsim submodule which is required for running Cooja
 
 `git submodule init`
+
 `git submodule update`
 
 Run Cooja and create new simulation
 
 `cd contiki/tools/cooja/`
+
 `ant run`
 
 Open new terminal and move to _sdn-wise-trickle/node_ directory, then run _RUNME.sh_ file to build node and sink firmware. This will create two new files _node.z1_ and _sink.z1_ in _sdn-wise-trickle/node/cooja_firmwares_ directory
