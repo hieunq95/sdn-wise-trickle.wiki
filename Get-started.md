@@ -16,7 +16,8 @@ Run Cooja and create new simulation
 `cd contiki/tools/cooja/`
 
 `ant run`
-![](https://www.dropbox.com/s/95wnot7ka133d3h/1.png?dl=0)
+[img1](https://www.dropbox.com/s/95wnot7ka133d3h/1.png?dl=0)
+![img1](https://www.dropbox.com/s/95wnot7ka133d3h/1.png?dl=0)
 
 Open new terminal and move to _sdn-wise-trickle/node_ directory, then run _RUNME.sh_ file to build node and sink firmware. This will create two new files _node.z1_ and _sink.z1_ in _sdn-wise-trickle/node/cooja_firmwares_ directory
 
