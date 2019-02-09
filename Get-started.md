@@ -1,18 +1,22 @@
 # Get started with SDN-WISE-Contiki & Java-based Controller 
 
 **Clone the remote repository **
+
 `git clone https://github.com/hieu1204/sdn-wise-trickle.git`
 `cd sdn-wise-trickle/`
 
 Update the mspsim submodule which is required for running Cooja
+
 `git submodule init`
 `git submodule update`
 
 Run Cooja and create new simulation
+
 `cd contiki/tools/cooja/`
 `ant run`
 
 Open new terminal and move to _sdn-wise-trickle/node_ directory, then run _RUNME.sh_ file to build node and sink firmware. This will create two new files _node.z1_ and _sink.z1_ in _sdn-wise-trickle/node/cooja_firmwares_ directory
+
 `./RUNME.sh `
 
 Move back to Cooja simulator and add nodes from newly created firmwares. Let's add one sink node and some other nodes. E.g. 1 sink and 5 nodes.
