@@ -3,6 +3,7 @@
 Clone the remote repository
 
 `git clone https://github.com/hieu1204/sdn-wise-trickle.git`
+
 `cd sdn-wise-trickle/`
 
 Update the _mspsim_ submodule which is required for running Cooja
