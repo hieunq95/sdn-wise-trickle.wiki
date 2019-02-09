@@ -1,6 +1,6 @@
 # Get started with SDN-WISE-Contiki & Java-based Controller 
 
-**Clone the remote repository **
+Clone the remote repository
 
 `git clone https://github.com/hieu1204/sdn-wise-trickle.git`
 `cd sdn-wise-trickle/`
@@ -16,9 +16,10 @@ Run Cooja and create new simulation
 `cd contiki/tools/cooja/`
 
 `ant run`
+
 [img1](https://www.dropbox.com/s/95wnot7ka133d3h/1.png?dl=0)
 
-![img1](https://www.dropbox.com/s/95wnot7ka133d3h/1.png?dl=0)
+[img1](https://www.dropbox.com/s/95wnot7ka133d3h/1.png?dl=0)
 
 Open new terminal and move to _sdn-wise-trickle/node_ directory, then run _RUNME.sh_ file to build node and sink firmware. This will create two new files _node.z1_ and _sink.z1_ in _sdn-wise-trickle/node/cooja_firmwares_ directory
 
