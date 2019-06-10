@@ -39,7 +39,7 @@ When all the nodes participated in the network, Controller will display the Shor
 
 [img4](https://www.dropbox.com/s/ht3xkjv1bteuvra/4.png?dl=0)
 
-Find more about Controller's work in _contiki/tools/sdnwise-controller_
+Find more about Controller's work [here](https://github.com/hieunq95/sdn-wise-trickle/tree/master/contiki/tools/sdnwise-controller)
 
 
 
